@@ -111,63 +111,110 @@ h2 {
 .skills-grid ul {
     list-style: none;
     padding: 0;
+    margin: 0;
+}
+
+.skills-grid ul li {
+    position: relative;
+    padding-left: 1.1em;
 }
 
 .skills-grid ul li::before {
     content: "\2022"; /* Bullet point */
     color: #77aaff;
-    display: inline-block;
-    width: 1em;
-    margin-left: -1em;
+    position: absolute;
+    left: 0;
+    top: 0;
 }
 
 /* Experience and Education Sections */
-.job-item, .education li {
-    margin-bottom: 15px;
+.job-item {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.job-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.education li {
+    margin-bottom: 8px;
 }
 
 .job-item h3 {
     margin-top: 0;
-    margin-bottom: 5px;
-    color: #555;
+    margin-bottom: 4px;
+    color: #333;
 }
 
 .job-item .company {
-    color: #77aaff;
-    font-weight: normal;
+    color: #4a86e8;
+    font-weight: 600;
 }
 
 .job-item .date {
     font-style: italic;
     color: #777;
-    margin-bottom: 10px;
+    font-size: 0.92em;
+    margin-top: 0;
+    margin-bottom: 12px;
     display: block;
 }
 
 .job-item ul {
     list-style: none;
     padding: 0;
+    margin: 0;
+}
+
+.job-item ul li {
+    position: relative;
+    padding-left: 1.25em;
+    margin-bottom: 8px;
+    line-height: 1.55;
+}
+
+.job-item ul li:last-child {
+    margin-bottom: 0;
 }
 
 .job-item ul li::before {
-    content: "\2023"; /* Triângulo */
-    color: #77aaff;
-    display: inline-block;
-    width: 1em;
-    margin-left: -1em;
+    content: "\25B8"; /* Triângulo preenchido */
+    color: #4a86e8;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.job-item ul ul {
+    margin-top: 8px;
+    padding-left: 0.5em;
+}
+
+.job-item ul ul li::before {
+    content: "\2022";
 }
 
 .education ul {
     list-style: none;
     padding: 0;
+    margin: 0;
+}
+
+.education ul li {
+    position: relative;
+    padding-left: 1.1em;
 }
 
 .education ul li::before {
     content: "\2022"; /* Bullet point */
     color: #77aaff;
-    display: inline-block;
-    width: 1em;
-    margin-left: -1em;
+    position: absolute;
+    left: 0;
+    top: 0;
 }
 
 /* Footer */
